@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Publishing app | Sports Story Factory</title>
+<meta name="description" content="How the Sports Story Factory publishing app works.">
+<link rel="icon" href="images/icon.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><div class="in">
+  <a class="name" href="index.html"><img src="images/icon.png" alt="" width="30" height="30">Sports Story Factory</a>
+  <nav aria-label="Main">
+    <a href="index.html">Home</a>
+    <a href="app.html" aria-current="page">Publishing app</a>
+    <a href="terms.html">Terms of Service</a>
+    <a href="privacy.html">Privacy Policy</a>
+  </nav>
+</div></header>
+
+<main class="band"><div class="paper">
+<h1>The Sports Story Factory publishing app</h1>
+<p>This is the tool we use to send our finished videos to our own TikTok, YouTube, Instagram and Facebook accounts. It runs on our own Windows computer. It is not offered for download, and today only the owner of Sports Story Factory uses it.</p>
+
+<h2>How it works</h2>
+<ul>
+<li><b>Connect.</b> The account owner signs in on the platform's own website and chooses which permissions to allow. The app never sees the password.</li>
+<li><b>Review.</b> The app shows the finished video and a suggested title or caption. The owner can watch the video and edit every word.</li>
+<li><b>Approve.</b> Nothing is sent until the owner approves that exact video for the chosen platforms.</li>
+<li><b>Send.</b> The app uploads the video through the platform's official programming interface and shows whether it arrived.</li>
+</ul>
+
+<h2>What it does on TikTok</h2>
+<p>The app uses TikTok's Login Kit and Content Posting API with these permissions:</p>
+<ul>
+<li><code>user.info.basic</code>: to show the name of the connected account.</li>
+<li><code>video.upload</code>: to send an approved video to the account's TikTok inbox as a draft. The owner then opens TikTok, writes the caption, chooses who can see it and posts it.</li>
+</ul>
+<p>The app can also post directly with <code>video.publish</code>. That option is switched off unless TikTok approves it.</p>
+
+<h2>Safe Test Mode</h2>
+<p>The app starts with public publishing locked. In this mode, YouTube uploads are private, Instagram and Facebook videos are uploaded without being published, and TikTok receives drafts only.</p>
+
+<h2>Your data</h2>
+<p>The <a href="privacy.html">Privacy Policy</a> lists exactly what the app reads, stores and sends. Use of the app is covered by our <a href="terms.html">Terms of Service</a>.</p>
+</div></main>
+
+<footer><div class="in">
+  <span>Sports Story Factory</span>
+  <nav aria-label="Policies">
+    <a href="terms.html">Terms of Service</a>
+    <a href="privacy.html">Privacy Policy</a>
+    <a href="index.html#contact">Contact</a>
+  </nav>
+</div></footer>
+</body>
+</html>
