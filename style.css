@@ -1,0 +1,68 @@
+/* Sports Story Factory. Colours come from the videos: stadium night, chalk, headline gold, pitch green. */
+:root { color-scheme: dark; --night: #0a0f24; --sky: #1c2a5a; --chalk: #f3f5ff; --soft: #b9c2e4;
+  --gold: #ffd23f; --pitch: #1d6b45; --deep: #072418; --line: #2b3666; }
+* { box-sizing: border-box; min-width: 0; }
+html { scroll-padding-top: 24px; -webkit-text-size-adjust: 100%; }
+body { margin: 0; background: var(--night); color: var(--chalk); overflow-x: clip;
+  font: 17px/1.6 "Segoe UI", system-ui, -apple-system, Roboto, Helvetica, Arial, sans-serif; }
+h1, h2, h3, .name { font-family: "Arial Black", "Segoe UI Black", system-ui, sans-serif; font-weight: 900;
+  line-height: 1.1; text-wrap: balance; }
+h1 { font-size: clamp(32px, 5.4vw, 56px); margin: 0 0 16px; }
+h2 { font-size: clamp(24px, 3.2vw, 34px); margin: 0 0 14px; }
+h3 { font-size: 19px; margin: 0 0 6px; }
+p { margin: 0 0 16px; max-width: 66ch; }
+img { display: block; max-width: 100%; height: auto; }
+a { color: var(--gold); text-underline-offset: 3px; }
+a:hover { color: #fff; }
+a:focus-visible { outline: 3px solid var(--gold); outline-offset: 3px; }
+
+.band { padding: clamp(40px, 6vw, 80px) max(5vw, 18px); }
+.in { max-width: 1140px; margin: 0 auto; }
+
+header { padding: 14px max(5vw, 18px); background: #060917; }
+header .in, footer .in { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 4px 28px; }
+.name { display: flex; align-items: center; gap: 10px; min-height: 44px; color: var(--chalk); text-decoration: none; }
+.name img { width: 30px; }
+nav { display: flex; flex-wrap: wrap; gap: 0 22px; }
+nav a { display: flex; align-items: center; min-height: 44px; color: var(--chalk); font-size: 16px; }
+nav a[aria-current] { color: var(--gold); }
+
+/* First screen: words in the night sky, the cast on the pitch */
+.hero { background: radial-gradient(60% 70% at 50% 85%, #3d5cb066, transparent), linear-gradient(#060917, var(--sky)); }
+.hero .words { padding: clamp(36px, 6vw, 72px) max(5vw, 18px) clamp(24px, 3vw, 40px); text-align: center; }
+.hero p { margin-inline: auto; font-size: clamp(17px, 1.7vw, 20px); color: #dde3fa; max-width: 56ch; }
+.stage { position: relative; overflow: hidden; }
+.stage::before { content: ""; position: absolute; inset: 62% 0 0; background: linear-gradient(var(--pitch), var(--deep));
+  border-top: 14px solid #0c1228; }
+.stage img { position: relative; width: min(1140px, 100%); margin: 0 auto; padding-bottom: 22px; }
+
+.stories { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(18px, 3vw, 36px); margin-top: 30px; }
+.stories img { width: 100%; border-radius: 10px; margin-bottom: 16px; }
+.stories p { font-size: 16px; color: var(--soft); margin: 0; }
+.green { background: linear-gradient(var(--pitch), #124a31); }
+.green a { color: #ffe384; }
+.two { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px clamp(28px, 6vw, 80px); }
+.two h2 { grid-column: 1 / -1; }
+
+/* Policies and the app page */
+.paper { max-width: 760px; margin: 0 auto; }
+.paper h2 { font-size: 23px; margin: 44px 0 10px; }
+.paper h1 + .when { color: var(--soft); }
+.paper li { margin-bottom: 8px; }
+.paper ul { padding-left: 22px; margin: 0 0 16px; }
+.wide { overflow-x: auto; margin-bottom: 18px; }
+table { width: 100%; border-collapse: collapse; font-size: 16px; }
+th, td { text-align: left; vertical-align: top; padding: 11px 14px 11px 0; border-bottom: 1px solid var(--line); }
+
+footer { padding: 26px max(5vw, 18px) 34px; background: #060917; font-size: 16px; color: var(--soft); }
+
+@media (max-width: 720px) {
+  .stage img { width: 168%; max-width: none; margin-left: -34%; }
+  .two { grid-template-columns: minmax(0, 1fr); }
+  .stories { grid-template-columns: minmax(0, 1fr); gap: 30px; }
+  .stories article { display: grid; grid-template-columns: 38% minmax(0, 1fr); gap: 16px; align-items: center; }
+  .stories img { margin: 0; }
+  thead { display: none; }
+  tr { display: block; padding: 10px 0; border-bottom: 1px solid var(--line); }
+  th, td { display: block; border: 0; padding: 2px 0; }
+}
